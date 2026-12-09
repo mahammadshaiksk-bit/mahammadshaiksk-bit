@@ -30,7 +30,6 @@ Passionate about building scalable backend applications and solving real-world p
 - JSP
 - Spring Boot
 - Spring Data JPA
-- Hibernate
 
 **Frontend Technologies**
 - HTML5
